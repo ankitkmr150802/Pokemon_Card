@@ -69,7 +69,8 @@ li {
 }
 
 span {
-  font-weight: bold;
+  font-weight: bolder;
+  color: #171515;
 }
 
 .container {
@@ -139,8 +140,9 @@ input[type="text"] {
 }
 
 .pokemon-card {
-  width: 36rem;
-  min-height: 42rem;
+  width: 100%; /* CHANGE THIS from 36rem */
+  max-width: 36rem; /* ADD THIS line */
+  margin: 0 auto; /* ADD THIS line to center the card */
   box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
     rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
   background-color: #fff;
@@ -339,3 +341,59 @@ input[type="text"] {
   right: 10rem;
 }
 
+/* ========================================= */
+/* RESPONSIVE MEDIA QUERIES                  */
+/* ========================================= */
+
+/* For Laptops & Large Tablets (up to 1200px wide) */
+@media (max-width: 1200px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  }
+}
+
+/* For Tablets (up to 992px wide) */
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  }
+
+  .theme-toggle-button {
+    right: 4rem; /* Move toggle button as screen shrinks */
+  }
+}
+
+/* For Mobile Phones (up to 768px wide) */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 3.8rem;
+  }
+
+  .pokemon-search input[type="text"] {
+    width: 90%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr; /* 1 card per row (single column) */
+  }
+
+  .pokemon-card {
+    min-height: auto; /* Let card height be natural on mobile */
+  }
+
+  /* Make the theme toggle icon larger and easier to tap on mobile */
+  .theme-toggle-button svg {
+    width: 28px;
+    height: 28px;
+  }
+  
+  /* Adjust header and button position for small screens */
+  .app-header {
+    justify-content: space-between;
+    padding: 0 0.5rem; /* Add a little space */
+  }
+  .theme-toggle-button {
+    position: static; /* Let the button sit naturally in the header */
+    transform: none;
+  }
+}
