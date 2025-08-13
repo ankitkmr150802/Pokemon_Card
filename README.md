@@ -25,13 +25,16 @@ PokéRealm offers a **seamless browsing experience** with **infinite scroll**, *
 ---
 
 ## 📸 Preview
-**Light Mode**
-![Light Mode Preview](https://lightss)
 
-**Dark Mode**
-![Dark Mode Preview](https://darkss)
+<p align="center">
+  <img src="lightss.png" alt="Light Mode" width="45%"/>  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="darkss.png" alt="Dark Mode" width="45%"/>
+</p>
+<p align="center"> &nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Light Mode</b>  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; <b>Dark Mode</b>
+</p>
 
----
+
 
 ## ✨ Features
 
