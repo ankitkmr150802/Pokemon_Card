@@ -1,12 +1,25 @@
-# React + Vite
+# The Ultimate Pokédex
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and visually appealing web application for exploring the world of Pokémon. Built with React and powered by the public PokéAPI, this project allows users to seamlessly browse, search, and discover their favorite Pokémon with a modern user interface.
 
-Currently, two official plugins are available:
+**Live Demo:** [Link to your live site on Render]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Key Features
+
+* **Infinite Scroll:** Effortlessly browse through hundreds of Pokémon without needing to click through pages.
+* **Live Search:** Instantly filter the list of Pokémon by name with a responsive search bar.
+* **Light/Dark Mode:** A sleek theme toggle for a comfortable viewing experience, day or night. The user's preference is saved in their browser.
+* **Responsive Design:** A clean, mobile-first design that looks great on desktops, tablets, and phones.
+* **Modern UI:** A visually appealing card-based layout with smooth transitions and a custom SVG loading animation.
+
+---
+
+## Tech Stack
+
+* **Frontend:** React.js
+* **Styling:** CSS3 (with CSS Variables for robust theming)
+* **API:** [PokéAPI](https://pokeapi.co/)
