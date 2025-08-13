@@ -1,25 +1,88 @@
 # The Ultimate Pokédex
 
-A responsive and visually appealing web application for exploring the world of Pokémon. Built with React and powered by the public PokéAPI, this project allows users to seamlessly browse, search, and discover their favorite Pokémon with a modern user interface.
+[![React](https://img.shields.io/badge/React-18.0-blue?logo=react&logoColor=white)](https://reactjs.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-orange)](https://pokemon-card-r002.onrender.com)
+[![Status](https://img.shields.io/badge/Status-Active-success.svg)]()
 
-**Live Demo:** [Link to your live site on Render]
+Explore the fascinating world of Pokémon with **PokéRealm**, a responsive and intuitive web application built using **React.js** and powered by the public **PokéAPI**.  
+PokéRealm offers a **seamless browsing experience** with **infinite scroll**, **real-time search**, and **dark/light mode** customization.
 
-
-
----
-
-## Key Features
-
-* **Infinite Scroll:** Effortlessly browse through hundreds of Pokémon without needing to click through pages.
-* **Live Search:** Instantly filter the list of Pokémon by name with a responsive search bar.
-* **Light/Dark Mode:** A sleek theme toggle for a comfortable viewing experience, day or night. The user's preference is saved in their browser.
-* **Responsive Design:** A clean, mobile-first design that looks great on desktops, tablets, and phones.
-* **Modern UI:** A visually appealing card-based layout with smooth transitions and a custom SVG loading animation.
+🚀 **Live Demo:** [PokéRealm on Render](https://pokemon-card-r002.onrender.com)
 
 ---
 
-## Tech Stack
+## 📑 Table of Contents
+- [Preview](#-preview)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Getting Started](#-getting-started)
+- [Deployment](#-deployment)
+- [Contributing](#-contributing)
+- [Credits](#-credits)
+- [License](#-license)
 
-* **Frontend:** React.js
-* **Styling:** CSS3 (with CSS Variables for robust theming)
-* **API:** [PokéAPI](https://pokeapi.co/)
+---
+
+## 📸 Preview
+**Light Mode**
+![Light Mode Preview](https://lightss)
+
+**Dark Mode**
+![Dark Mode Preview](https://darkss)
+
+---
+
+## ✨ Features
+
+- **Extensive Pokémon Database** – Access detailed information for hundreds of Pokémon, sourced directly from the **PokéAPI**.
+- **Infinite Scroll** – Browse the entire Pokédex effortlessly without page reloads.
+- **Real-time Search** – Instantly find your favorite Pokémon by name.
+- **Dark & Light Mode** – Toggle between themes with preferences saved locally.
+- **Responsive Design** – Optimized for desktops, tablets, and mobile devices.
+- **Modern UI** – Clean card-based layout with smooth animations and transitions.
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology    | Purpose |
+|--------------|---------|
+| **React.js** | Frontend framework |
+| **CSS3**     | Styling with CSS Variables for theming |
+| **PokéAPI V2** | Pokémon data and images |
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Prerequisites
+Ensure you have **Node.js** and **npm** (or **yarn**) installed.
+
+### 2️⃣ Clone the Repository & Setup
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+```
+
+3️⃣ Install Dependencies
+```bash
+
+npm install
+# or
+yarn install
+```
+
+4️⃣ Run Locally
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+By default, the app will run at:
+👉 http://localhost:5173
+
+
+<p align="center">💡 <i>Made with ❤️ by <a href="https://github.com/ankitkmr150802">Ankit Kumar</a></i></p>
+
